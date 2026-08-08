@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Connections — Curious</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="dot"></span>Curious <small>18+</small></a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="nav">
+        <a href="discover.html">Discover</a>
+        <a href="connections.html">Connections</a>
+        <a href="messages.html">Messages</a>
+        <a href="profile.html">Profile</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:40px">
+    <div class="wrap" style="max-width:720px">
+      <h1 style="font-size:2rem">Connections</h1>
+      <p class="muted">Manage friends, incoming requests, and requests you've sent.</p>
+      <div class="conn-tabs mt-3">
+        <button class="active" data-tab="friends">Friends</button>
+        <button data-tab="requests">Requests</button>
+        <button data-tab="sent">Sent</button>
+      </div>
+      <div id="conn-list"></div>
+    </div>
+  </section>
+
+  <div class="modal-back" id="report-modal">
+    <div class="modal">
+      <button class="close" data-close="report-modal">×</button>
+      <h3>Report or block <span id="report-who">member</span></h3>
+      <div class="field mt-2"><select id="report-reason">
+        <option>Fake profile</option><option>Spam</option><option>Scam</option>
+        <option>Harassment</option><option>Privacy violation</option><option>Inappropriate content</option>
+      </select></div>
+      <div class="flex gap">
+        <button class="btn btn-primary" onclick="submitReport()">Submit report</button>
+        <button class="btn btn-ghost" onclick="submitReport()">Block user</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile — Curious</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html"><span class="dot"></span>Curious <small>18+</small></a>
+      <button class="nav-toggle" aria-label="Menu">☰</button>
+      <nav class="nav">
+        <a href="discover.html">Discover</a>
+        <a href="connections.html">Connections</a>
+        <a href="messages.html">Messages</a>
+        <a href="profile.html">Profile</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="section" style="padding-top:40px">
+    <div class="wrap">
+      <div class="profile-hero">
+        <div>
+          <div class="photo" style="position:relative">
+            <img class="avatar-lg" src="images/avatar-3.svg" alt="Sofia">
+            <span class="wm" style="position:absolute;bottom:10px;right:12px;color:rgba(255,255,255,.6);font-size:.65rem;text-transform:uppercase;letter-spacing:.1em">Curious</span>
+          </div>
+          <div class="flex gap mt-2">
+            <button class="btn btn-primary btn-block" onclick="location.href='messages.html'">Message</button>
+          </div>
+          <div class="flex gap mt-2">
+            <button class="btn btn-ghost btn-sm" style="flex:1">Connect</button>
+            <button class="icon-btn" onclick="openReport('Sofia')" title="Report or block">⚑</button>
+          </div>
+        </div>
+        <div>
+          <div class="flex between center">
+            <h1 style="font-size:2.4rem">Sofia, 24</h1>
+            <span class="status online"><span class="pip"></span>Online now</span>
+          </div>
+          <p class="muted">Recife, Brazil · Speaks Portuguese, English, Spanish</p>
+          <p class="mt-2">Curious about the world and the people in it. Dancer, part-time traveller, full-time coffee drinker. Looking to meet interesting people for good conversation and maybe new friendships.</p>
+          <div class="tags mt-2" style="display:flex;gap:.4rem;flex-wrap:wrap">
+            <span class="pill">Dance</span><span class="pill">Travel</span><span class="pill">Languages</span><span class="pill">Coffee</span>
+          </div>
+          <h3 class="mt-3" style="font-size:1.2rem">Photos</h3>
+          <div class="gallery">
+            <div class="photo"><img src="images/avatar-3.svg" alt=""></div>
+            <div class="photo"><img src="images/avatar-1.svg" alt=""></div>
+            <div class="photo"><img src="images/avatar-5.svg" alt=""></div>
+          </div>
+          <p class="muted mt-2" style="font-size:.78rem">Images are watermarked and protected against casual download. Note: no website can fully block screenshots.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="modal-back" id="report-modal">
+    <div class="modal">
+      <button class="close" data-close="report-modal">×</button>
+      <h3>Report or block <span id="report-who">member</span></h3>
+      <div class="field mt-2"><select id="report-reason">
+        <option>Fake profile</option><option>Spam</option><option>Scam</option>
+        <option>Harassment</option><option>Privacy violation</option><option>Inappropriate content</option>
+      </select></div>
+      <div class="flex gap">
+        <button class="btn btn-primary" onclick="submitReport()">Submit report</button>
+        <button class="btn btn-ghost" onclick="submitReport()">Block user</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/config.js"></script>
+  <script src="js/ui.js"></script>
+  <script src="js/privacy.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

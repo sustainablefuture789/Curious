@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400">
+  <defs><linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#4fd6a8"/><stop offset="1" stop-color="#322459"/>
+  </linearGradient></defs>
+  <rect width="300" height="400" fill="url(#g3)"/>
+  <circle cx="150" cy="150" r="70" fill="rgba(255,255,255,.25)"/>
+  <text x="150" y="180" font-family="Georgia,serif" font-size="90" fill="#fff" text-anchor="middle">S</text>
+  <rect x="70" y="250" width="160" height="110" rx="55" fill="rgba(255,255,255,.2)"/>
+</svg>
